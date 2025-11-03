@@ -1,4 +1,4 @@
-# SiFli Relay Control
+# SiFli Automated Test Platform Control
 
 一个用于通过串口控制继电器阵列的Python库。
 

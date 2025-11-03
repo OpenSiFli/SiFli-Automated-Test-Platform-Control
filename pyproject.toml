@@ -1,5 +1,5 @@
 [project]
-name = "sifli-relay-control"
+name = "sifli-automated-test-platform-control"
 version = "0.1.0"
 description = "A Python library for controlling relay arrays via serial port communication"
 authors = [
